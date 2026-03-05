@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [74.3550, 31.5180],
+          [74.3587, 31.5204],
+          [74.3620, 31.5225]
+        ]
+      },
+      "properties": {
+        "name": "Main Boulevard",
+        "type": "primary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [74.3570, 31.5190],
+          [74.3600, 31.5220],
+          [74.3630, 31.5240]
+        ]
+      },
+      "properties": {
+        "name": "Liberty Road",
+        "type": "secondary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [74.3587, 31.5150],
+          [74.3587, 31.5204],
+          [74.3587, 31.5250]
+        ]
+      },
+      "properties": {
+        "name": "Central Avenue",
+        "type": "tertiary"
+      }
+    }
+  ]
+}

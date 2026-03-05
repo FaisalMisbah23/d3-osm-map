@@ -1,0 +1,25 @@
+{
+"type":"FeatureCollection",
+"features":[
+{
+"type":"Feature",
+"geometry":{
+"type":"Point",
+"coordinates":[74.3587,31.5204]
+},
+"properties":{
+"name":"Main Market Stop"
+}
+},
+{
+"type":"Feature",
+"geometry":{
+"type":"Point",
+"coordinates":[74.3600,31.5220]
+},
+"properties":{
+"name":"Liberty Stop"
+}
+}
+]
+}
